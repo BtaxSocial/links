@@ -55,7 +55,7 @@ const GUIDES = [
  * לוואטסאפ: "https://wa.me/972XXXXXXXXX" (מספר בפורמט בינלאומי, בלי 0 ובלי מקפים)
  */
 const SOCIALS = [
-  { label: "WhatsApp", icon: "whatsapp", url: "#" }, // TODO: https://wa.me/972...
+  { label: "WhatsApp", icon: "whatsapp", url: "https://wa.me/972552690818" },
   { label: "Facebook", icon: "facebook", url: "https://www.facebook.com/profile.php?id=61597015562670" },
   { label: "Instagram", icon: "instagram", url: "https://www.instagram.com/avi.becker.lawyer/" },
   { label: "TikTok", icon: "tiktok", url: "https://www.tiktok.com/@abeckerlaw" },

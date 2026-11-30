@@ -56,7 +56,7 @@ const GUIDES = [
  */
 const SOCIALS = [
   { label: "WhatsApp", icon: "whatsapp", url: "#" }, // TODO: https://wa.me/972...
-  { label: "Facebook", icon: "facebook", url: "https://www.facebook.com/bybqr.132528/?locale=he_IL" },
+  { label: "Facebook", icon: "facebook", url: "https://www.facebook.com/profile.php?id=61597015562670" },
   { label: "Instagram", icon: "instagram", url: "https://www.instagram.com/avi.becker.lawyer/" },
   { label: "TikTok", icon: "tiktok", url: "https://www.tiktok.com/@abeckerlaw" },
 ];
